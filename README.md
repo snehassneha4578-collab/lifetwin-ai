@@ -10,7 +10,7 @@
 
 An AI-powered decision-support prototype for exploring choices, reflecting on personal priorities, considering alternative scenarios, and organizing meaningful next steps.
 
-[🚀 Live Dashboard](https://lifetwin-ai-five.vercel.app)
+[🚀 Live Dashboard](https://lifetwin-j2fgd4wn5-snehassneha4578-collab.vercel.app/?utm_source=chatgpt.com)
 
 [💻 GitHub Repository](https://github.com/snehassneha4578-collab/lifetwin-ai)
 
